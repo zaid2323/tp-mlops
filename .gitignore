@@ -1,0 +1,5 @@
+﻿.venv/
+mlartifacts/
+mlflow.db
+__pycache__/
+*.pyc
