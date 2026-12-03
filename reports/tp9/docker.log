@@ -1,0 +1,143 @@
+**********************
+
+Début de la transcription Windows PowerShell
+
+Heure de début : 20261203201003
+
+Nom d'utilisateur : DESKTOP-7UM6EPM\PC
+
+Utilisateur runAs :  DESKTOP-7UM6EPM\PC
+
+Nom de la configuration :
+
+Ordinateur : DESKTOP-7UM6EPM (Microsoft Windows NT 10.0.26300.0)
+
+Application hôte : C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\PC\AppData\Local\Temp/tp9-docker.ps1
+
+ID de processus : 14492
+
+PSVersion: 5.1.26100.9818
+
+PSEdition: Desktop
+
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+
+BuildVersion: 10.0.26100.9818
+
+CLRVersion: 4.0.30319.42000
+
+WSManStackVersion: 3.0
+
+PSRemotingProtocolVersion: 2.3
+
+SerializationVersion: 1.1.0.1
+
+**********************
+
+Transcription démarrée, le fichier de sortie est C:\Users\PC\OneDrive\Bureau\tp-mlops\reports\tp9/docker.log
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+initial=2.165
+
+PS>Erreur de terminaison (Invoke-RestMethod) : « La connexion sous-jacente a été fermée : La connexion a été interrompue de manière inattendue. »
+
+PS>Erreur de terminaison (Invoke-RestMethod) : « La connexion sous-jacente a été fermée : La connexion a été interrompue de manière inattendue. »
+
+PS>Erreur de terminaison (Invoke-RestMethod) : « La connexion sous-jacente a été fermée : La connexion a été interrompue de manière inattendue. »
+
+PS>Erreur de terminaison (Invoke-RestMethod) : « La connexion sous-jacente a été fermée : La connexion a été interrompue de manière inattendue. »
+
+{
+
+    "docs":  200,
+
+    "health":  {
+
+                   "statut":  "ok",
+
+                   "version":  "1.0",
+
+                   "hote":  "3aeaf5f2b983"
+
+               },
+
+    "prediction":  {
+
+                       "fraude":  true,
+
+                       "probabilite":  0.6738,
+
+                       "version":  "1.0",
+
+                       "hote":  "3aeaf5f2b983"
+
+                   }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+bon-ordre=3.373
+
+
+
+mauvais-initial=181.392
+
+
+
+mauvais-ordre=229.675
+
+
+
+
+
+
+
+
+
+{
+
+    "avant":  "sha256:dfdc4dcd645d783d9c4f4ad85e6b8faca037e9108fee142821cb9519ef168502",
+
+    "taille_octets":  157230080,
+
+    "apres":  "sha256:dfdc4dcd645d783d9c4f4ad85e6b8faca037e9108fee142821cb9519ef168502"
+
+}
+
+**********************
+
+Fin de la transcription Windows PowerShell
+
+Heure de fin : 20261203201754
+
+**********************

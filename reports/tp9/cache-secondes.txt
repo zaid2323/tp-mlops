@@ -1,0 +1,7 @@
+initial=2.165
+
+bon-ordre=3.373
+
+mauvais-initial=181.392
+
+mauvais-ordre=229.675

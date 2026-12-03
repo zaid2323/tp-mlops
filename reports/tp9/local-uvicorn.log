@@ -1,0 +1,7 @@
+INFO:     127.0.0.1:61528 - "GET /health HTTP/1.1" 200 OK
+
+INFO:     127.0.0.1:61528 - "POST /predict HTTP/1.1" 200 OK
+
+INFO:     127.0.0.1:61528 - "GET /docs HTTP/1.1" 200 OK
+
+INFO:     127.0.0.1:61528 - "POST /predict HTTP/1.1" 422 Unprocessable Entity

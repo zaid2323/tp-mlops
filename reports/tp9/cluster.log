@@ -1,0 +1,49 @@
+**********************
+
+Début de la transcription Windows PowerShell
+
+Heure de début : 20261203200721
+
+Nom d'utilisateur : DESKTOP-7UM6EPM\PC
+
+Utilisateur runAs :  DESKTOP-7UM6EPM\PC
+
+Nom de la configuration :
+
+Ordinateur : DESKTOP-7UM6EPM (Microsoft Windows NT 10.0.26300.0)
+
+Application hôte : C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\PC\AppData\Local\Temp/tp9-create.ps1
+
+ID de processus : 32100
+
+PSVersion: 5.1.26100.9818
+
+PSEdition: Desktop
+
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+
+BuildVersion: 10.0.26100.9818
+
+CLRVersion: 4.0.30319.42000
+
+WSManStackVersion: 3.0
+
+PSRemotingProtocolVersion: 2.3
+
+SerializationVersion: 1.1.0.1
+
+**********************
+
+Transcription démarrée, le fichier de sortie est reports/tp9/cluster.log
+
+
+
+
+
+**********************
+
+Fin de la transcription Windows PowerShell
+
+Heure de fin : 20261203201802
+
+**********************

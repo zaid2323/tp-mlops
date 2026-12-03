@@ -1,0 +1,11 @@
+20:20:30 {'v1.0': 21} pods: 4 erreurs: 0
+
+20:20:32 {'v1.0': 21} pods: 4 erreurs: 0
+
+20:20:34 {'v1.0': 22} pods: 4 erreurs: 0
+
+20:20:36 {'v1.0': 21} pods: 4 erreurs: 0
+
+Reponses par pod: {'fraude-api-7b597b698c-q2mw8': 25, 'fraude-api-7b597b698c-wnqfr': 16, 'fraude-api-7b597b698c-56n4r': 20, 'fraude-api-7b597b698c-tt9j9': 24}
+
+TOTAL {"versions": {"v1.0": 85}, "pods": {"fraude-api-7b597b698c-q2mw8": 25, "fraude-api-7b597b698c-wnqfr": 16, "fraude-api-7b597b698c-56n4r": 20, "fraude-api-7b597b698c-tt9j9": 24}, "erreurs": 0}

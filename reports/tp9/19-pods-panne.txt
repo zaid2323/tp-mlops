@@ -1,0 +1,7 @@
+NAME                          READY   STATUS    RESTARTS      AGE
+
+fraude-api-5646748c6d-jqj5n   1/1     Running   0             86s
+
+fraude-api-5646748c6d-nzhg8   1/1     Running   0             98s
+
+fraude-api-5d84bf5589-86vxv   0/1     Error     2 (34s ago)   40s

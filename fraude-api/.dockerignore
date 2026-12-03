@@ -1,0 +1,7 @@
+.venv
+data
+**/__pycache__
+.git
+*.tar
+k8s
+models/.gitignore

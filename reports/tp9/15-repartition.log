@@ -1,0 +1,11 @@
+20:20:07 {'v1.0': 22} pods: 2 erreurs: 0
+
+20:20:09 {'v1.0': 20} pods: 2 erreurs: 0
+
+20:20:11 {'v1.0': 21} pods: 2 erreurs: 0
+
+20:20:13 {'v1.0': 20} pods: 2 erreurs: 0
+
+Reponses par pod: {'fraude-api-7b597b698c-tt9j9': 42, 'fraude-api-7b597b698c-q2mw8': 41}
+
+TOTAL {"versions": {"v1.0": 83}, "pods": {"fraude-api-7b597b698c-tt9j9": 42, "fraude-api-7b597b698c-q2mw8": 41}, "erreurs": 0}

@@ -1,0 +1,14 @@
+{
+  "docs": 200,
+  "health": {
+    "statut": "ok",
+    "version": "1.0",
+    "hote": "3aeaf5f2b983"
+  },
+  "prediction": {
+    "fraude": true,
+    "probabilite": 0.6738,
+    "version": "1.0",
+    "hote": "3aeaf5f2b983"
+  }
+}

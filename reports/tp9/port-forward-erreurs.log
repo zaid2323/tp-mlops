@@ -1,0 +1,16 @@
+I1203 20:20:03.812557   26896 log.go:244] (0x1bdff67c0420) (0x1bdff69cb5e0) Create stream
+I1203 20:20:03.902625   26896 log.go:244] (0x1bdff67c0420) (0x1bdff69cb5e0) Stream added, broadcasting: 1
+I1203 20:20:03.907461   26896 log.go:244] (0x1bdff67c0420) Reply frame received for 1
+I1203 20:20:03.907966   26896 log.go:244] (0x1bdff69cb5e0) (1) Writing data frame
+I1203 20:20:03.909181   26896 log.go:244] (0x1bdff67c0420) (0x1bdff6f6a000) Create stream
+I1203 20:20:03.909715   26896 log.go:244] (0x1bdff67c0420) (0x1bdff6f6a000) Stream added, broadcasting: 3
+I1203 20:20:03.912481   26896 log.go:244] (0x1bdff67c0420) Reply frame received for 3
+I1203 20:20:03.913021   26896 log.go:244] (0x1bdff6f6a000) (3) Writing data frame
+I1203 20:20:03.918364   26896 log.go:244] (0x1bdff67c0420) Data frame received for 3
+I1203 20:20:03.918886   26896 log.go:244] (0x1bdff6f6a000) (3) Data frame handling
+I1203 20:20:03.918886   26896 log.go:244] (0x1bdff6f6a000) (3) Data frame sent
+I1203 20:20:03.943284   26896 log.go:244] (0x1bdff6f6a000) (3) Writing data frame
+I1203 20:20:03.943797   26896 log.go:244] (0x1bdff6f6a000) (3) Writing data frame
+I1203 20:20:03.986308   26896 log.go:244] (0x1bdff67c0420) Data frame received for 3
+I1203 20:20:03.987413   26896 log.go:244] (0x1bdff6f6a000) (3) Data frame handling
+I1203 20:20:03.987957   26896 log.go:244] (0x1bdff6f6a000) (3) Data frame sent

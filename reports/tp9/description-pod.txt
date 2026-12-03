@@ -1,0 +1,121 @@
+Name:             fraude-api-7b597b698c-q2mw8
+
+Namespace:        default
+
+Priority:         0
+
+Service Account:  default
+
+Node:             tp-mlops-control-plane/172.20.0.2
+
+Start Time:       Thu, 03 Dec 2026 20:18:36 +0000
+
+Labels:           app=fraude-api
+
+                  pod-template-hash=7b597b698c
+
+Annotations:      <none>
+
+Status:           Running
+
+IP:               10.244.0.5
+
+IPs:
+
+  IP:           10.244.0.5
+
+Controlled By:  ReplicaSet/fraude-api-7b597b698c
+
+Containers:
+
+  api:
+
+    Container ID:   containerd://786406ab6cf2dc27203d610c9498d172995d99f70c8ea5ca5f8fa492e922e429
+
+    Image:          fraude-api:1.0
+
+    Image ID:       docker.io/library/import-2026-12-03@sha256:c98a33f0376b845975c5a6de86f54e4dc0eed83603343cf423ac601682b560ab
+
+    Port:           8000/TCP
+
+    Host Port:      0/TCP
+
+    State:          Running
+
+      Started:      Thu, 03 Dec 2026 20:18:36 +0000
+
+    Ready:          True
+
+    Restart Count:  0
+
+    Limits:
+
+      cpu:     500m
+
+      memory:  512Mi
+
+    Requests:
+
+      cpu:        100m
+
+      memory:     256Mi
+
+    Readiness:    http-get http://:8000/health delay=0s timeout=1s period=10s successThreshold=1 failureThreshold=3
+
+    Environment:  <none>
+
+    Mounts:
+
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-c7444 (ro)
+
+Conditions:
+
+  Type                        Status
+
+  PodReadyToStartContainers   True
+
+  Initialized                 True
+
+  Ready                       True
+
+  ContainersReady             True
+
+  PodScheduled                True
+
+Volumes:
+
+  kube-api-access-c7444:
+
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+
+    TokenExpirationSeconds:  3607
+
+    ConfigMapName:           kube-root-ca.crt
+
+    Optional:                false
+
+    DownwardAPI:             true
+
+QoS Class:                   Burstable
+
+Node-Selectors:              <none>
+
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+
+Events:
+
+  Type     Reason     Age                From               Message
+
+  ----     ------     ----               ----               -------
+
+  Normal   Scheduled  86s                default-scheduler  Successfully assigned default/fraude-api-7b597b698c-q2mw8 to tp-mlops-control-plane
+
+  Normal   Pulled     86s                kubelet            spec.containers{api}: Container image "fraude-api:1.0" already present on machine and can be accessed by the pod
+
+  Normal   Created    86s                kubelet            spec.containers{api}: Container created
+
+  Normal   Started    86s                kubelet            spec.containers{api}: Container started
+
+  Warning  Unhealthy  86s (x2 over 86s)  kubelet            spec.containers{api}: Readiness probe failed: Get "http://10.244.0.5:8000/health": dial tcp 10.244.0.5:8000: connect: connection refused

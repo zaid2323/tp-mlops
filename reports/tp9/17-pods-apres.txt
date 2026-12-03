@@ -1,0 +1,9 @@
+NAME                          READY   STATUS    RESTARTS   AGE
+
+fraude-api-7b597b698c-q2mw8   1/1     Running   0          2m16s
+
+fraude-api-7b597b698c-tt9j9   1/1     Running   0          2m16s
+
+fraude-api-7b597b698c-wnqfr   1/1     Running   0          36s
+
+fraude-api-7b597b698c-zsdth   1/1     Running   0          12s

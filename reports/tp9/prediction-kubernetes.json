@@ -1,0 +1,13 @@
+{
+  "prediction": {
+    "fraude": true,
+    "probabilite": 0.6738,
+    "version": "1.0",
+    "hote": "fraude-api-7b597b698c-q2mw8"
+  },
+  "health": {
+    "statut": "ok",
+    "version": "1.0",
+    "hote": "fraude-api-7b597b698c-q2mw8"
+  }
+}
