@@ -1,0 +1,40 @@
+{
+  "protocole": "TLSv1.3",
+  "chiffrement": "TLS_AES_256_GCM_SHA384",
+  "certificat_non_approuve_refuse": true,
+  "cle_absente": {
+    "code": 401,
+    "body": {
+      "detail": "Cle d'API absente ou invalide"
+    }
+  },
+  "prediction_authentifiee": {
+    "code": 200,
+    "body": {
+      "fraude": true,
+      "probabilite": 0.6738,
+      "version_modele": "1.0.0",
+      "id_requete": "c232baa2494440bab17c3d0cbd17afa8"
+    }
+  },
+  "validation": {
+    "code": 422,
+    "body": {
+      "detail": [
+        {
+          "type": "less_than_equal",
+          "loc": [
+            "body",
+            "nuit"
+          ],
+          "msg": "Input should be less than or equal to 1",
+          "input": 2,
+          "ctx": {
+            "le": 1
+          }
+        }
+      ]
+    }
+  },
+  "secret_absent_du_journal": true
+}

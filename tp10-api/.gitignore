@@ -1,0 +1,6 @@
+.env
+certs/
+.venv/
+models/model.pkl
+__pycache__/
+.pytest_cache/

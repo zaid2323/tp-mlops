@@ -1,0 +1,30 @@
+{
+  "charge_unique": {
+    "requetes": 200,
+    "clients": 1,
+    "req_s": 10.81,
+    "mediane_ms": 90.75,
+    "p95_ms": 115.61
+  },
+  "1_processus": {
+    "requetes": 400,
+    "clients": 20,
+    "req_s": 9.76,
+    "mediane_ms": 2104.93,
+    "p95_ms": 2977.92
+  },
+  "rechargement": {
+    "requetes": 200,
+    "clients": 1,
+    "req_s": 5.81,
+    "mediane_ms": 158.52,
+    "p95_ms": 252.41
+  },
+  "2_processus": {
+    "requetes": 400,
+    "clients": 20,
+    "req_s": 27.46,
+    "mediane_ms": 726.38,
+    "p95_ms": 1140.03
+  }
+}

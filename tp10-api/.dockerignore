@@ -1,0 +1,7 @@
+**
+!requirements.txt
+!api/
+!api/service.py
+!api/main_securisee.py
+!models/
+!models/model.pkl

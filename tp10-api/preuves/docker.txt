@@ -1,0 +1,4 @@
+API_KEY absente de la configuration de l image
+UID 1000 - modele en lecture seule pour le service et fichiers locaux exclus
+GET /health 200
+POST /v1/predict 200 {"fraude": true, "probabilite": 0.6738, "version_modele": "1.0.0", "id_requete": "667efa3d298845e1aa4def1d61bdb170"}

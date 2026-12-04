@@ -1,0 +1,101 @@
+{
+  "Flask": {
+    "nominal": {
+      "fraude": true,
+      "probabilite": 0.6738
+    },
+    "montant_invalide": {
+      "detail": [
+        {
+          "loc": [
+            "montant"
+          ],
+          "msg": "Input should be a valid number, unable to parse string as a number",
+          "type": "float_parsing"
+        }
+      ]
+    },
+    "code_invalide": 422
+  },
+  "FastAPI": {
+    "nominal": {
+      "fraude": true,
+      "probabilite": 0.6738
+    },
+    "montant_invalide": {
+      "detail": [
+        {
+          "type": "float_parsing",
+          "loc": [
+            "body",
+            "montant"
+          ],
+          "msg": "Input should be a valid number, unable to parse string as a number",
+          "input": "abc"
+        }
+      ]
+    },
+    "code_invalide": 422
+  },
+  "routes": {
+    "health": {
+      "code": 200,
+      "body": {
+        "statut": "ok",
+        "modele_charge": true
+      }
+    },
+    "model-info": {
+      "code": 200,
+      "body": {
+        "version_modele": "1.0.0",
+        "variables": [
+          "montant",
+          "anciennete",
+          "freq_24h",
+          "nuit"
+        ]
+      }
+    },
+    "prediction": {
+      "code": 200,
+      "body": {
+        "fraude": true,
+        "probabilite": 0.6738,
+        "version_modele": "1.0.0",
+        "id_requete": "b8f7c440cf42400c82843bb01ab24186"
+      }
+    },
+    "422": {
+      "code": 422,
+      "body": {
+        "detail": [
+          {
+            "type": "greater_than",
+            "loc": [
+              "body",
+              "montant"
+            ],
+            "msg": "Input should be greater than 0",
+            "input": -5,
+            "ctx": {
+              "gt": 0.0
+            }
+          }
+        ]
+      }
+    },
+    "405": {
+      "code": 405,
+      "body": {
+        "detail": "Method Not Allowed"
+      }
+    },
+    "404": {
+      "code": 404,
+      "body": {
+        "detail": "Not Found"
+      }
+    }
+  }
+}
