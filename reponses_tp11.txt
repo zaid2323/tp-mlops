@@ -1,7 +1,7 @@
 TP 11 - Applications web Flask, Django et mobile
 Compte rendu - Reponses aux 10 questions
 
-Etat : API locale et Docker, sites Flask et Django et parcours Flutter Web realises. Les captures et les traces des essais figurent dans tp11-projet/bilan-tp11.md. Le test de delai Flutter est automatise. La variante telephone et le bonus APK restent non joues.
+Etat : API locale et Docker, sites Flask et Django et parcours Flutter Web realises. Les captures et les traces des essais figurent dans tp11/bilan-tp11.md. Le test de delai Flutter est automatise. La variante telephone et le bonus APK restent non joues.
 
 ----------------------------------------------------------------------
 Question 1. Verification des donnees
