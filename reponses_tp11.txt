@@ -1,0 +1,64 @@
+TP 11 - Applications web Flask, Django et mobile
+Compte rendu - Reponses aux 10 questions
+
+Etat : API locale et Docker, sites Flask et Django et parcours Flutter Web realises. Les captures et les traces des essais figurent dans tp11-projet/bilan-tp11.md. Le test de delai Flutter est automatise. La variante telephone et le bonus APK restent non joues.
+
+----------------------------------------------------------------------
+Question 1. Verification des donnees
+----------------------------------------------------------------------
+
+Un arbre applique des regles numeriques meme a un montant negatif, car il ignore les regles metier. Controler a la saisie pour le retour utilisateur, dans les routes ou formulaires serveur et dans le schema de l'API qui protege toutes les entrees.
+
+----------------------------------------------------------------------
+Question 2. Mise a jour du modele
+----------------------------------------------------------------------
+
+Flask charge un fichier local, donc chaque instance doit recevoir le nouveau fichier et recharger le modele. Django appelle un service central. On deploie le modele dans l'API, et Django continue de fonctionner si le contrat et l'adresse restent compatibles.
+
+----------------------------------------------------------------------
+Question 3. Fichiers Django et historique
+----------------------------------------------------------------------
+
+models.py decrit les donnees, forms.py valide les formulaires, views.py traite les requetes, urls.py route les URL et admin.py configure l'administration. La base du site conserve les demandes et leurs resultats pour l'historique. Le journal de l'API conserve surtout des informations techniques de suivi.
+
+----------------------------------------------------------------------
+Question 4. CORS
+----------------------------------------------------------------------
+
+Le navigateur compare l'origine avec celle de l'API, port inclus. Une page sur 8090 demande d'ajouter son origine exacte a la configuration CORS. Un appel serveur a serveur Django et une application mobile native ne sont pas soumis a cette politique du navigateur.
+
+----------------------------------------------------------------------
+Question 5. Adresses selon la plateforme
+----------------------------------------------------------------------
+
+localhost dans l'emulateur vise l'emulateur lui-meme. 10.0.2.2 est l'alias special de l'hote pour l'emulateur Android, et Chrome sur le PC utilise localhost. Flutter kIsWeb permet de choisir l'adresse du navigateur. Sur un telephone physique, utiliser l'adresse reseau du PC joignable depuis le telephone.
+
+----------------------------------------------------------------------
+Question 6. Tester la couche service
+----------------------------------------------------------------------
+
+Tester la couche HTTP seule permet de distinguer contrat, erreurs reseau et erreurs d'interface. Sans delai d'attente, un serveur qui ne repond pas peut laisser l'ecran attendre indefiniment.
+
+----------------------------------------------------------------------
+Question 7. Quatre etats de l'ecran
+----------------------------------------------------------------------
+
+Initial, chargement, resultat et erreur. Desactiver le bouton pendant l'appel evite les requetes en double et les resultats arrives dans un ordre inattendu.
+
+----------------------------------------------------------------------
+Question 8. Conteneurisation transparente
+----------------------------------------------------------------------
+
+Les applications utilisent l'URL configuree et le contrat HTTP. Si adresse, routes, authentification et format restent compatibles, changer le processus qui sert l'API ne demande pas de modifier les clients.
+
+----------------------------------------------------------------------
+Question 9. Secret cote serveur et mobile
+----------------------------------------------------------------------
+
+La cle cote Django reste privee si elle demeure sur le serveur. Une cle embarquee est recuperable dans l'application distribuee. Pour le grand public, prevoir une authentification par utilisateur et des jetons courts, avec quotas et autorisations cote serveur.
+
+----------------------------------------------------------------------
+Question 10. Publication Android
+----------------------------------------------------------------------
+
+Servir une API HTTPS avec un certificat valide et une adresse de production. Configurer les applications sur HTTPS, verifier le certificat et retirer les exceptions de trafic HTTP de developpement.

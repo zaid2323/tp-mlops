@@ -1,0 +1,17 @@
+{
+  "execution": "Uvicorn",
+  "prediction": {
+    "fraude": true,
+    "probabilite": 0.6738,
+    "version_modele": "1.0.0",
+    "id_requete": "96b415f2b52a41d5ac2a40c7b689881a"
+  },
+  "reference_django": "0742dd7f0e9d4932b99722ebbd151410",
+  "cors_autorise": 200,
+  "cors_refuse": 400,
+  "cle_invalide": 401,
+  "montant_invalide": 422,
+  "flask_sans_api": 200,
+  "django_sans_api": 503,
+  "trace_correllee": true
+}

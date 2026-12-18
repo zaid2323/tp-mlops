@@ -1,0 +1,26 @@
+INFO:     172.17.0.1:52208 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:52218 - "GET /docs HTTP/1.1" 200 OK
+INFO:     172.17.0.1:44902 - "POST /v1/predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:44916 - "POST /v1/predict HTTP/1.1" 401 Unauthorized
+INFO:     172.17.0.1:44918 - "POST /v1/predict HTTP/1.1" 422 Unprocessable Entity
+INFO:     172.17.0.1:44928 - "OPTIONS /v1/predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:44940 - "OPTIONS /v1/predict HTTP/1.1" 400 Bad Request
+INFO:     172.17.0.1:44948 - "POST /v1/predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:44956 - "POST /v1/predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:44968 - "POST /v1/predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:54536 - "POST /v1/predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:54542 - "POST /v1/predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:57662 - "POST /v1/predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:57662 - "POST /v1/predict HTTP/1.1" 422 Unprocessable Entity
+INFO:     Origines Web autorisees : ['http://localhost:8081', 'http://localhost:8082', 'http://127.0.0.1:8081', 'http://127.0.0.1:8082']
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     prediction id=9d22e387fe6540a5a83c4728d743bc5c version=1.0.0 proba=0.6738 duree_ms=27.1
+INFO:     prediction id=e2ce35b87f094d2593c5bb0f0d0d79f9 version=1.0.0 proba=0.6738 duree_ms=19.3
+INFO:     prediction id=e691e4108ba9460197ec4a5cc4c5d44e version=1.0.0 proba=0.0000 duree_ms=18.1
+INFO:     prediction id=7558a16b9f424de88ace7d7a1006a7a3 version=1.0.0 proba=1.0000 duree_ms=39.9
+INFO:     prediction id=9e6f1142bf2146b58f08dfb71a12b1ef version=1.0.0 proba=0.6738 duree_ms=19.5
+INFO:     prediction id=b420a5f85228428984bc68a9305e68b8 version=1.0.0 proba=0.6738 duree_ms=47.0
+INFO:     prediction id=d2c2df3f39294256b2c320664a76b7cb version=1.0.0 proba=0.6738 duree_ms=21.6

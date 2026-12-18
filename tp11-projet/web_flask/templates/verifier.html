@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Vérification Flask</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='fraude.css') }}">
+<main><h1>Contrôle de fraude</h1><p>Flask · Modèle local</p>
+<form method="post">
+<label>Montant (MAD)<input name="montant" type="number" min="0.01" max="1000000" step="0.01" value="{{ valeurs.montant }}" required></label>
+<label>Ancienneté (mois)<input name="anciennete" type="number" min="0" max="600" value="{{ valeurs.anciennete }}" required></label>
+<label>Opérations sur 24 h<input name="freq_24h" type="number" min="0" max="500" value="{{ valeurs.freq_24h }}" required></label>
+<label class="check"><input name="nuit" type="checkbox" {% if valeurs.nuit %}checked{% endif %}> Opération de nuit</label>
+<button>Vérifier</button>
+</form>
+{% if erreur %}<p role="alert">{{ erreur }}</p>{% endif %}
+{% if resultat %}<section class="result" role="status"><strong>{{ 'Fraude probable' if resultat.fraude else 'Fraude peu probable' }}</strong><p>Probabilité de fraude {{ resultat.probabilite }}</p></section>{% endif %}
+</main></html>

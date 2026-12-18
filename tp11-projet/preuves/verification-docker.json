@@ -1,0 +1,17 @@
+{
+  "execution": "Docker",
+  "prediction": {
+    "fraude": true,
+    "probabilite": 0.6738,
+    "version_modele": "1.0.0",
+    "id_requete": "9d22e387fe6540a5a83c4728d743bc5c"
+  },
+  "reference_django": "b420a5f85228428984bc68a9305e68b8",
+  "cors_autorise": 200,
+  "cors_refuse": 400,
+  "cle_invalide": 401,
+  "montant_invalide": 422,
+  "flask_sans_api": 200,
+  "django_sans_api": 503,
+  "trace_correllee": true
+}

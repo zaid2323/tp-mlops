@@ -1,0 +1,10 @@
+{% load static %}
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Vérification Django</title><link rel="stylesheet" href="{% static 'fraude.css' %}">
+<main><h1>Contrôle de fraude</h1><p>Django · API de prédiction</p>
+<form method="post">{% csrf_token %}{{ formulaire.as_p }}<button>Vérifier</button></form>
+{% if erreur %}<p role="alert">{{ erreur }}</p>{% endif %}
+{% if resultat %}<section class="result" role="status"><strong>{% if resultat.fraude %}Fraude probable{% else %}Fraude peu probable{% endif %}</strong><p>Probabilité de fraude {{ resultat.probabilite|floatformat:4 }}</p><small>Modèle {{ resultat.version_modele }} · Référence {{ resultat.id_requete }}</small></section>{% endif %}
+<p><a href="/admin/">Administration</a></p>
+</main></html>

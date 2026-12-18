@@ -1,0 +1,10 @@
+**/.env
+**/db.sqlite3
+**/model.pkl
+**/.venv/
+.deps/
+**/__pycache__/
+**/node_modules/
+**/build/
+**/.dart_tool/
+**/.expo/
